@@ -5,6 +5,7 @@
 - 💞️ My favorite fullstack frameworks are Django and Frappe while VueJS is my first choice frontend framework
 - I recently discovered HTMX and I love it too.
 - 📫 You can reach me easily via twitter @hamzabawumia
+- Now A.I. has changed the whole game. Are we still coding or we are just Clauding. 
 
 <!---
 hamzabawumia/hamzabawumia is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
